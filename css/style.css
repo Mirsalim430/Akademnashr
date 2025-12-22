@@ -87,14 +87,7 @@ body{
 .hero-heading{
     font-size: 40px;
     line-height: 1.2;
-    letter-spacing: 0.5px;
     font-family: "Roboto Condensed", "Roboto", "Arial", sans-serif;
-
-}
-.hero-text{
-font-size: 16px;
-line-height: 1.5;
-letter-spacing:0.5px;
 }
 
 .hero-img{
@@ -106,8 +99,6 @@ letter-spacing:0.5px;
     width: 440px;
     font-size: 72px;
     line-height: 1.2;
-    letter-spacing: 0.5px;
-
 }
 .feature-list{
     display: flex;
@@ -122,15 +113,9 @@ letter-spacing:0.5px;
     height: 100px;
     background-color: rgba(255, 117, 0, 0.2);
 }
-.feature-info{
-    font-style: 16px;
-    line-height: 1.20;
-    letter-spacing: 0.5px;
-}
 .features-title{
     font-style: 24px;
     line-height: 1.2;
-    letter-spacing: 0.5px;
     font-family: "Roboto Condensed", "Roboto", "Arial", sans-serif;
 }
 
@@ -148,11 +133,6 @@ letter-spacing:0.5px;
     line-height: 48px;
     font-family: "Roboto Condensed", "Roboto", "Arial", sans-serif;
 }
-.promo-text{
-font-style: 16px;
-line-height: 1.2;
-}
-
 .promo-highlight{
     color: #ff7500;
 }
@@ -214,6 +194,5 @@ opacity: 0.6;
     opacity: 0.8;
 }
 .site-footer-links a:focus {
-
     opacity: 0.6;
 }
